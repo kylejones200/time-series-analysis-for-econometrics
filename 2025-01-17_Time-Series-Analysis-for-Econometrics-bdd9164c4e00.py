@@ -1,13 +1,17 @@
 # Description: Short example for Time Series Analysis for Econometrics.
 
 import logging
+from pathlib import Path
 
+import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 import statsmodels.api as sm
 from arch import arch_model
 from data_io import read_csv
 from statsmodels.tsa.stattools import adfuller, coint
+
+plt.style.use(Path(__file__).with_name("article.mplstyle"))
 
 logger = logging.getLogger(__name__)
 logging.basicConfig(

@@ -77,8 +77,6 @@ python-dateutil==2.9.0.post0
     # via
     #   matplotlib
     #   pandas
-pyyaml==6.0.3
-    # via time-series-analysis-for-econometrics
 scipy==1.17.1
     # via
     #   arch

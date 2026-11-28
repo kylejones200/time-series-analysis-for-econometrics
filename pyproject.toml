@@ -8,7 +8,6 @@ dependencies = [
     "numpy>=2.4.4",
     "pandas>=3.0.3",
     "pytest>=9.0.3",
-    "pyyaml>=6.0.3",
     "statsmodels>=0.14.6",
     "arch>=7.0",
     "linearmodels>=6.0",
