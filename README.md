@@ -11,20 +11,25 @@ Economic data has properties that make standard time series methods either wrong
 ```
 .
 ├── README.md           # This file
-├── main.py            # Main entry point
-├── config.yaml        # Configuration file
-├── requirements.txt   # Python dependencies
-├── src/               # Core functions
-│   ├── core.py        # Econometric analysis functions
-│   └── plotting.py    # Tufte-style plotting utilities
-├── tests/             # Unit tests
-├── data/              # Data files
-└── images/            # Generated plots and figures
+├── article.md         # The article as published
+├── 2025-01-17_Time-Series-Analysis-for-Econometrics-bdd9164c4e00.py  # Article code
+├── article.mplstyle   # Shared matplotlib style
+├── pyproject.toml     # Dependencies (uv)
+├── requirements.txt   # Dependencies exported from uv.lock
+└── tests/             # Smoke tests
 ```
 
-## Configuration
+## Running
 
-Edit `config.yaml` to customize analysis parameters and output settings.
+The script is the article's code listing: stationarity and cointegration tests, ARIMA, VAR,
+GARCH, error-correction and panel models. It imports `read_csv` from a `data_io` helper module
+that is not part of this repository; provide that module (or use `pandas.read_csv`) and the
+`gdp_data.csv` / `inflation_data.csv` inputs before running it:
+
+```bash
+uv sync
+uv run python 2025-01-17_Time-Series-Analysis-for-Econometrics-bdd9164c4e00.py
+```
 
 ## Econometric Methods
 
